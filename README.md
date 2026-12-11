@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ConnectHub - Real-Time Email & Chat Platform
 
 ConnectHub is a full-featured communication platform built with Flask, SQLAlchemy, Flask-SocketIO, Bootstrap 5, Firebase Authentication, and native Web Notifications.
@@ -119,3 +120,6 @@ Visit `http://localhost:5000` in your browser. Default administrator credentials
 pytest -v -p no:flask
 ```
 
+=======
+# real-time-email-and-chat-app
+>>>>>>> 6b3bede9eb3bf30f4a4fa8f1df5b9b7a2669dbee
